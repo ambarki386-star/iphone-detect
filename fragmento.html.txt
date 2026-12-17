@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detectando dispositivo…</title>
+<style>
+  body{
+    background:#000;color:#fff;font-family:-apple-system,sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    height:100vh;margin:0;text-align:center;
+  }
+</style>
+<script>
+window.onload = function() {
+  var esApple = /iPhone|iPad|iPod/.test(navigator.userAgent);
+
+  if (esApple) {
+    // 👇 CAMBIA ESTE LINK POR EL TUYO
+    window.location.href = "https://tu-servidor.com/borrar-todo.mobileconfig";
+  } else {
+    document.body.innerHTML =
+      "<div><h2>📱 Solo funciona en iPhone</h2>" +
+      "<p>Abre este link desde un iPhone o iPad</p></div>";
+  }
+};
+</script>
+</head>
+<body>
+  <h1>Cargando…</h1>
+</body>
+</html>
