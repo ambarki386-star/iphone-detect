@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.mdm</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tutorial.borrartodo.mdm</string>
+            <key>PayloadUUID</key>
+            <string>33333333-3333-3333-3333-333333333333</string>
+            <key>PayloadDisplayName</key>
+            <string>MDM - Ejemplo no operativo</string>
+            <key>PayloadOrganization</key>
+            <string>Tutorial</string>
+            <key>ServerURL</key>
+            <string>https://tu-servidor.com/mdm</string>
+            <key>CheckInURL</key>
+            <string>https://tu-servidor.com/checkin</string>
+            <key>Topic</key>
+            <string>com.apple.mgmt.External.XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX</string>
+            <key>IdentityCertificateUUID</key>
+            <string>44444444-4444-4444-4444-444444444444</string>
+            <key>SignMessage</key>
+            <false/>
+            <key>CheckOutWhenRemoved</key>
+            <true/>
+        </dict>
+    </array>
+
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadIdentifier</key>
+    <string>com.tutorial.borrartodo</string>
+    <key>PayloadUUID</key>
+    <string>55555555-5555-5555-5555-555555555555</string>
+    <key>PayloadDisplayName</key>
+    <string>Ejemplo MDM no operativo</string>
+    <key>PayloadOrganization</key>
+    <string>Tutorial</string>
+</dict>
+</plist>
